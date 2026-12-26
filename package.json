@@ -14,25 +14,29 @@
     "test:coverage": "turbo test:coverage",
     "test:e2e": "turbo test:e2e",
     "test:e2e:ui": "turbo test:e2e:ui",
-    "delete-node-modules": " rm -rf node_modules apps/*/node_modules packages/*/node_modules"
+    "delete-node-modules": " rm -rf node_modules apps/*/node_modules packages/*/node_modules",
+    "cf:whoami": "wrangler whoami",
+    "cf:login": "wrangler login --browser false",
+    "cf:logout": "wrangler logout"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.1",
+    "@babel/plugin-proposal-decorators": "^8.0.2",
+    "@biomejs/biome": "2.6.7",
     "@vitest/coverage-istanbul": "catalog:",
     "@vitest/ui": "catalog:",
     "husky": "^9.1.7",
-    "lint-staged": "^17.0.8",
+    "lint-staged": "^17.6.0",
     "tsx": "catalog:",
-    "turbo": "^2.10.0",
+    "turbo": "^2.11.11",
     "typescript": "catalog:",
-    "ultracite": "7.5.6",
+    "ultracite": "8.2.0",
     "vitest": "catalog:",
     "wrangler": "catalog:"
   },
   "lint-staged": {
-    "*.{js,jsx,ts,tsx,json,jsonc,css,scss,md,mdx}": [
-      "pnpm dlx ultracite fix"
+    "*.{js,jsx,mjs,cjs,ts,tsx,mts,cts,json,jsonc,css,scss,less,vue,svelte,astro,html,md,mdx,yaml,yml,graphql,gql}": [
+      "pnpm exec ultracite fix"
     ]
   },
-  "packageManager": "pnpm@11.9.0"
+  "packageManager": "pnpm@12.18.0"
 }

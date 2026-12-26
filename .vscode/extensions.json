@@ -1,9 +1,65 @@
 {
   "recommendations": [
+    // theme
+    "miguelsolorio.symbols",
+
+    // git support
+    "mhutchie.git-graph",
+
+    // version support
+    "pflannery.vscode-versionlens",
+
+    // linting and formatting
     "biomejs.biome",
-    "unifiedjs.vscode-mdx",
+    "oxc.oxc-vscode",
+    "esbenp.prettier-vscode",
+
+    // environment variables
     "mikestead.dotenv",
+
+    // HTTP client support
+    "humao.rest-client",
+
+    // CSS and Tailwind support
     "csstools.postcss",
-    "bradlc.vscode-tailwindcss"
+    "bradlc.vscode-tailwindcss",
+
+    // testing support
+    "vitest.explorer",
+    "cucumberopen.cucumber-official",
+
+    // astro support
+    "astro-build.astro-vscode",
+
+    // svelte support
+    "svelte.svelte-vscode",
+
+    // expo support
+    "expo.vscode-expo-tools",
+
+    // rust support
+    "rust-lang.rust-analyzer",
+
+    // python support
+    "ms-python.python",
+    "ms-python.vscode-python-envs",
+    "charliermarsh.ruff",
+    "astral-sh.ty",
+
+    // file preview
+    "repreng.csv",
+    "bierner.markdown-mermaid",
+    "unifiedjs.vscode-mdx",
+    "marp-team.marp-vscode",
+    "tamasfe.even-better-toml",
+    "redhat.vscode-xml",
+    "redhat.vscode-yaml",
+    "tomoki1207.pdf",
+    "apaya.webm-player",
+    "jock.svg",
+    "qwtel.sqlite-viewer",
+    "ngtystr.ppm-pgm-viewer-for-vscode",
+    "ohziinteractivestudio.ohzi-vscode-glb-viewer",
+    "likec4.likec4-vscode"
   ]
 }

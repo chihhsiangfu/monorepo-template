@@ -8,7 +8,8 @@
   "assist": {
     "actions": {
       "source": {
-        "organizeImports": "on"
+        "organizeImports": "on",
+        "useSortedPackageJson": "off"
       }
     }
   },
@@ -21,7 +22,8 @@
       "!**/components/ui",
       "!**/*.html",
       "!**/*.css",
-      "!**/*.svg"
+      "!**/*.svg",
+      "!**/*.astro"
     ]
   },
   "formatter": {
@@ -52,7 +54,11 @@
   },
   "linter": {
     "rules": {
+      "performance": {
+        "noJsxPropsBind": "off"
+      },
       "style": {
+        "useConsistentArrowReturn": "off",
         "useFilenamingConvention": {
           "level": "error",
           "options": {
@@ -63,6 +69,24 @@
       }
     }
   },
+  "overrides": [
+    {
+      "includes": ["**/e2e/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "useConsistentTestIt": {
+              "level": "error",
+              "options": {
+                "function": "test",
+                "withinDescribe": "test"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "extends": [
     "ultracite/biome/core",
     "ultracite/biome/react",

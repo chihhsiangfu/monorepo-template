@@ -43,9 +43,22 @@
     "editor.defaultFormatter": "biomejs.biome"
   },
   "[python]": {
-    "editor.defaultFormatter": "ms-python.autopep8"
+    "editor.defaultFormatter": "charliermarsh.ruff"
   },
   "[rust]": {
     "editor.defaultFormatter": "rust-lang.rust-analyzer"
-  }
+  },
+  "[cucumber]": {
+    "editor.defaultFormatter": "CucumberOpen.cucumber-official"
+  },
+  "python.terminal.useEnvFile": true
+  // "[markdown]": {
+  //   "editor.defaultFormatter": "biomejs.biome"
+  // },
+  // "[mdx]": {
+  //   "editor.defaultFormatter": "biomejs.biome"
+  // },
+  // "[yaml]": {
+  //   "editor.defaultFormatter": "biomejs.biome"
+  // }
 }
