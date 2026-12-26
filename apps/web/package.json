@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "check-types": "tsc -b"
+    "check-types": "tsc -b",
+    "deploy": "pnpm build && pnpm exec wrangler deploy"
   },
   "dependencies": {
     "react": "catalog:",
@@ -19,6 +20,7 @@
     "@types/react-dom": "catalog:",
     "@vitejs/plugin-react": "catalog:",
     "typescript": "catalog:",
-    "vite": "catalog:"
+    "vite": "catalog:",
+    "wrangler": "catalog:"
   }
 }
